@@ -1,25 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react"
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+
+class App1 extends React.Component{
+  render(){
+  // const {name,city}=this.props
+  return(
+    <div>
+      <h1>props details</h1>
+     <h1>name:{this.props.name}</h1>
+     <h1>city:{this.props.city}</h1>
     </div>
-  );
+  )
 }
-
-export default App;
+}
+class App2 extends React.Component{
+  render(){
+  return(
+    <div>
+      <h1>props info pass</h1>
+      <App1 name={"yuvaraj"} city={"tpt"}/>
+    </div>
+  )
+}
+}
+export default App2
